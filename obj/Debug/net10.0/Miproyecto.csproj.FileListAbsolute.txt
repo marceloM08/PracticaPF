@@ -1,0 +1,15 @@
+C:\Users\Patricia Membreño\Downloads\MiProyectoPF\PracticaPF\bin\Debug\net10.0\Miproyecto.exe
+C:\Users\Patricia Membreño\Downloads\MiProyectoPF\PracticaPF\bin\Debug\net10.0\Miproyecto.deps.json
+C:\Users\Patricia Membreño\Downloads\MiProyectoPF\PracticaPF\bin\Debug\net10.0\Miproyecto.runtimeconfig.json
+C:\Users\Patricia Membreño\Downloads\MiProyectoPF\PracticaPF\bin\Debug\net10.0\Miproyecto.dll
+C:\Users\Patricia Membreño\Downloads\MiProyectoPF\PracticaPF\bin\Debug\net10.0\Miproyecto.pdb
+C:\Users\Patricia Membreño\Downloads\MiProyectoPF\PracticaPF\obj\Debug\net10.0\Miproyecto.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Patricia Membreño\Downloads\MiProyectoPF\PracticaPF\obj\Debug\net10.0\Miproyecto.AssemblyInfoInputs.cache
+C:\Users\Patricia Membreño\Downloads\MiProyectoPF\PracticaPF\obj\Debug\net10.0\Miproyecto.AssemblyInfo.cs
+C:\Users\Patricia Membreño\Downloads\MiProyectoPF\PracticaPF\obj\Debug\net10.0\Miproyecto.csproj.CoreCompileInputs.cache
+C:\Users\Patricia Membreño\Downloads\MiProyectoPF\PracticaPF\obj\Debug\net10.0\Miproyecto.sourcelink.json
+C:\Users\Patricia Membreño\Downloads\MiProyectoPF\PracticaPF\obj\Debug\net10.0\Miproyecto.dll
+C:\Users\Patricia Membreño\Downloads\MiProyectoPF\PracticaPF\obj\Debug\net10.0\refint\Miproyecto.dll
+C:\Users\Patricia Membreño\Downloads\MiProyectoPF\PracticaPF\obj\Debug\net10.0\Miproyecto.pdb
+C:\Users\Patricia Membreño\Downloads\MiProyectoPF\PracticaPF\obj\Debug\net10.0\Miproyecto.genruntimeconfig.cache
+C:\Users\Patricia Membreño\Downloads\MiProyectoPF\PracticaPF\obj\Debug\net10.0\ref\Miproyecto.dll

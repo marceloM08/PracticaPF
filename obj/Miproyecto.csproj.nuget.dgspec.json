@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Marcelo\\Downloads\\Practicas\\Miproyecto\\Miproyecto.csproj": {}
+    "C:\\Users\\Patricia Membreño\\Downloads\\MiProyectoPF\\PracticaPF\\Miproyecto.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Marcelo\\Downloads\\Practicas\\Miproyecto\\Miproyecto.csproj": {
+    "C:\\Users\\Patricia Membreño\\Downloads\\MiProyectoPF\\PracticaPF\\Miproyecto.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Marcelo\\Downloads\\Practicas\\Miproyecto\\Miproyecto.csproj",
+        "projectUniqueName": "C:\\Users\\Patricia Membreño\\Downloads\\MiProyectoPF\\PracticaPF\\Miproyecto.csproj",
         "projectName": "Miproyecto",
-        "projectPath": "C:\\Users\\Marcelo\\Downloads\\Practicas\\Miproyecto\\Miproyecto.csproj",
-        "packagesPath": "C:\\Users\\Marcelo\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Marcelo\\Downloads\\Practicas\\Miproyecto\\obj\\",
+        "projectPath": "C:\\Users\\Patricia Membreño\\Downloads\\MiProyectoPF\\PracticaPF\\Miproyecto.csproj",
+        "packagesPath": "C:\\Users\\Patricia Membreño\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Patricia Membreño\\Downloads\\MiProyectoPF\\PracticaPF\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\Marcelo\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\Patricia Membreño\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net10.0"
