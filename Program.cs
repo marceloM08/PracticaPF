@@ -7,6 +7,13 @@ int[] edades = new int[25];
 
 
 //3. mayores de edad
-
+int mayor = edades [0];
+for (int i = 0; i < 25 ; i++)
+{
+if (edades [i] > mayor )
+    {
+        mayor = edades [i];
+    }
+}
 
 //4. menores de edad
